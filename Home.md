@@ -1,5 +1,5 @@
 Welcome to the NetRadar wiki!
-* Dependencies install
+* [Dependencies install](https://github.com/SlobodskovSATechnologies/NetRadar/wiki/Dependencies-install)
   * OpenSSL
   * Boost
 * Get started //TODO
