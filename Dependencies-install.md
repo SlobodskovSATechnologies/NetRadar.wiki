@@ -41,8 +41,21 @@ You're beautiful!
 
 # Boost
 ## Windows
-Go to the official website of a [specific version](https://www.boost.org/releases/1.91.0/) of the library or the [latest current](https://www.boost.org/releases/latest/) version. We will see the following window:  
-![alt](url)
+The first option is the library's official website. Go to the website of a [specific version](https://www.boost.org/releases/1.91.0/) of the library or the [latest current](https://www.boost.org/releases/latest/) version. We will see the following window:  
+![alt](https://github.com/SlobodskovSATechnologies/NetRadar/blob/main/github/wiki/Boost_website.png)
+
+The second one is a [project page](https://github.com/boostorg/boost/releases) on GitHub with releases that are actually no different. However, I note that releases on GitHub can be downloaded marked "nodocs", they are much smaller in size.  
+
+The next step is to unpack the resulting archive into a pre-prepared "libs" folder (see the beginning of the article).  
+let's assume that we did everything right, then we will see the following path in the explorer (for example):
+```sh
+C:\Projects\Software\libs\boost_1.91.0
+```
+In order for the project to pull up everything without additional tinkering, rename the folder to a simple "boost" and ... ready!  
+We need this result:
+```sh
+C:\Projects\Software\libs\boost
+```
 
 ## Unix
 //TODO
