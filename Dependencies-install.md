@@ -1,5 +1,7 @@
 # Windows
 First and most importantly, when building a project on Windows, you must create an environment variable in PATH with the value "libs", which points to a directory with manually installed libraries. Without this, you will have to edit the solution/project yourself for proper compilation.  
+And remember that it only works after a reboot.  
+
 # Unix
 ???  
 
@@ -39,6 +41,8 @@ You're beautiful!
 
 # Boost
 ## Windows
-//TODO
+Go to the official website of a [specific version](https://www.boost.org/releases/1.91.0/) of the library or the [latest current](https://www.boost.org/releases/latest/) version. We will see the following window:  
+![alt](url)
+
 ## Unix
 //TODO
