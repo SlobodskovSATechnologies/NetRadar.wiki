@@ -3,7 +3,11 @@ First and most importantly, when building a project on Windows, you must create 
 And remember that it only works after a reboot.  
 
 # Unix
-???  
+You just need create two dirs:
+```ssh
+/home/username/libs
+/home/username/projects
+```  
 
 # OpenSSL
 ## Windows
