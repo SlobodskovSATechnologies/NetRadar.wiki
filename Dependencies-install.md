@@ -1,8 +1,9 @@
-# Windows
+# Preparations
+## Windows
 First and most importantly, when building a project on Windows, you must create an environment variable in PATH with the value "libs", which points to a directory with manually installed libraries. Without this, you will have to edit the solution/project yourself for proper compilation.  
 And remember that it only works after a reboot.  
 
-# Unix
+## Unix
 You just need create two dirs:
 ```ssh
 /home/username/libs
