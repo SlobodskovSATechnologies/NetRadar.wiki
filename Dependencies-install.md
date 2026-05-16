@@ -62,7 +62,7 @@ C:\Projects\Software\libs\boost
 ```
 
 ## Unix
-The easiest way is via github. Go to the directory and download the archive from the list of releases (it is recommended to download "nodocs" archives, without documentation):  
+The easiest way is via [github](https://github.com/boostorg/boost/releases). Go to the directory and download the archive from the list of releases (it is recommended to download "nodocs" archives, without documentation):  
 ```sh
 cd /home/username/libs
 wget https://github.com/boostorg/boost/releases/download/boost-1.91.0-1/boost-1.91.0-1-b2-nodocs.tar.gz
