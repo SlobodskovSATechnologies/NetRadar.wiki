@@ -62,4 +62,16 @@ C:\Projects\Software\libs\boost
 ```
 
 ## Unix
-//TODO
+The easiest way is via github. Go to the directory and download the archive from the list of releases (it is recommended to download "nodocs" archives, without documentation):  
+```sh
+cd /home/username/libs
+wget https://github.com/boostorg/boost/releases/download/boost-1.91.0-1/boost-1.91.0-1-b2-nodocs.tar.gz
+```
+The next step is to unpack the archive and cleanup:  
+```sh
+tar -xzvf boost-1.91.0-1-b2-nodocs.tar.gz && rm boost-1.91.0-1-b2-nodocs.tar.gz
+```
+The last step is to rename the boost folder, deleting the version indication:  
+```sh
+mv ./boost-1.91.0-1 ./boost
+```
